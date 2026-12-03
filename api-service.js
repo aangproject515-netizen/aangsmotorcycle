@@ -1,6 +1,6 @@
 const ApiService = {
   // URL Web App Google Apps Script (sama persis dengan ApiService.kt)
-  GAS_URL: "https://script.google.com/macros/s/AKfycbwtT4zm8E71byB0YJPvXCxzNZ7EUea8nXaWHlq79byb7R7JQAKHkV0XioWtD2aicHWQ/exec",
+  GAS_URL: "https://script.google.com/macros/s/AKfycbxoHkLPtVKgu6FOVUnCZMD9zI8c0DIyVrq4xyfEO_D-d94lb-1p2FWHpdpvf-gaHjqnnQ/exec",
 
   buildTrackingUrl(noWo) {
     return `${this.GAS_URL}?wo=${encodeURIComponent(noWo)}`;
